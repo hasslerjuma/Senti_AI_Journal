@@ -5,7 +5,7 @@
 **Authors:** Hassler Juma & Joseph Njoroge
 **Journal:** Senti AI Journal · Vol. 1, No. 1 · Article 001
 **Date:** May 2026
-**DOI:** [10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)
+**DOI:** [10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.20108784)
 **Licence:** CC BY-NC 4.0
 
 ---
