@@ -11,7 +11,7 @@ Built in Nairobi, Kenya. Governed by Kenyan law.
 
 | No. | Title | Date | DOI |
 |-----|-------|------|-----|
-| 001 | [The Intelligence Gap](entries/001-the-intelligence-gap/entry.md) | May 2026 | [10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX) |
+| 001 | [The Intelligence Gap](entries/001-the-intelligence-gap/entry.md) | May 2026 | [10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/ZENODO.20108784) |
 | 002 | [Beyond the Transaction](entries/002-beyond-the-transaction/entry.md) | June 2026 | [10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX) |
 
 ---
