@@ -126,7 +126,7 @@ Senti AI is a reference architecture and a live product simultaneously. The arch
 
 5. Republic of Kenya. (2023). *Finance Act, 2023*. Kenya Gazette Supplement No. 97 (Acts No. 4). Government Printer.
 
-6. Juma, H., & Njoroge, J. (2026). The intelligence gap: Africa has mobile money. It needs financial intelligence. *Senti AI Journal, 1*(1), Art. 001. https://doi.org/10.5281/zenodo.XXXXXXX
+6. Juma, H., & Njoroge, J. (2026). The intelligence gap: Africa has mobile money. It needs financial intelligence. *Senti AI Journal, 1*(1), Art. 001. https://doi.org/10.5281/zenodo.20108784
 
 7. Center for International Private Enterprise. (2022). *Micro, small and medium enterprises participation in Kenya digital economy*. CIPE. https://www.cipe.org/resources/micro-small-and-medium-enterprises-msmes-participation-in-kenyas-digital-economy-gaining-a-seat-a-voice-and-an-opportunity-at-the-table/
 
